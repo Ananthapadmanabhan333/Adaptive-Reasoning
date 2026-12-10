@@ -1,0 +1,45 @@
+name: memory_constrained_class_il
+seed: 42
+deterministic: true
+device: auto
+
+stream:
+  dataset: synthetic_gaussian
+  scenario: class_il
+  input_dim: 16
+  num_classes: 6
+  num_tasks: 3
+  batch_size: 32
+  num_steps: 45
+  expose_task_id: false
+
+model:
+  architecture: mlp
+  hidden_dims: [128, 64]
+  dropout: 0.1
+  norm_type: batch
+
+memory:
+  capacity: 120
+  selection_strategy: importance_weighted
+  store_logits: true
+  probe_size: 36
+
+continual_learning:
+  learning_rate: 0.003
+  epochs_per_batch: 2
+  replay_batch_size: 24
+
+controller:
+  controller_type: rule_based
+  available_strategies:
+    - noop
+    - ewc
+    - experience_replay
+    - der_pp
+    - agem
+
+evaluation:
+  eval_every_n_steps: 2
+  output_dir: results
+  save_artifacts: true

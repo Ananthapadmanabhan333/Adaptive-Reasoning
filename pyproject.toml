@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-reason"
+version = "0.2.0"
+description = "ADAPTIVE-REASON: Continual Learning and Adaptive Intelligence Under Distribution Shift"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "ADAPTIVE-REASON Research Project" }
+]
+dependencies = [
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scikit-learn>=1.3.0",
+    "scipy>=1.11.0",
+    "pydantic>=2.5.0",
+    "PyYAML>=6.0",
+    "river>=0.21.0",
+    "matplotlib>=3.7.0",
+    "fastapi>=0.110.0",
+    "uvicorn>=0.27.0",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra -q"

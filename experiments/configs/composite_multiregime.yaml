@@ -1,0 +1,107 @@
+name: benchmark_composite_multiregime
+seed: 11
+deterministic: true
+device: auto
+
+stream:
+  dataset: synthetic_gaussian
+  scenario: composite
+  input_dim: 16
+  num_classes: 6
+  batch_size: 32
+  eval_samples_per_regime: 160
+  expose_task_id: false
+  phases:
+    - name: stationary_init
+      regime_type: stationary
+      num_steps: 14
+      domain_id: 0
+      concept_id: 0
+      active_classes: [0, 1, 2]
+      shift_intensity: 0.0
+    - name: class_expansion
+      regime_type: class_incremental
+      num_steps: 14
+      domain_id: 0
+      concept_id: 0
+      active_classes: [3, 4, 5]
+      shift_intensity: 1.0
+    - name: covariate_shift_d1
+      regime_type: covariate_shift
+      num_steps: 14
+      domain_id: 1
+      concept_id: 0
+      active_classes: [0, 1, 2, 3, 4, 5]
+      shift_intensity: 1.6
+    - name: noisy_burst
+      regime_type: noisy
+      num_steps: 10
+      domain_id: 1
+      concept_id: 0
+      active_classes: [0, 1, 2, 3, 4, 5]
+      shift_intensity: 1.6
+      label_noise_rate: 0.25
+    - name: real_concept_drift
+      regime_type: concept_drift
+      num_steps: 14
+      domain_id: 1
+      concept_id: 1
+      active_classes: [0, 1, 2, 3, 4, 5]
+      shift_intensity: 1.6
+    - name: recurring_domain0
+      regime_type: recurring
+      num_steps: 14
+      domain_id: 0
+      concept_id: 0
+      active_classes: [0, 1, 2, 3, 4, 5]
+      shift_intensity: 0.0
+
+model:
+  architecture: mlp
+  input_dim: 16
+  hidden_dims: [128, 64]
+  num_classes: 6
+  dropout: 0.1
+  norm_type: batch
+
+memory:
+  capacity: 350
+  selection_strategy: class_balanced
+  store_logits: true
+  probe_size: 40
+
+uncertainty:
+  method: mc_dropout
+  mc_passes: 3
+  mc_every_n_steps: 4
+  probe_every_n_steps: 4
+  enable_temperature_scaling: true
+
+continual_learning:
+  optimizer: adam
+  learning_rate: 0.004
+  epochs_per_batch: 2
+  replay_batch_size: 32
+  ewc_lambda: 25.0
+  der_alpha: 0.5
+  der_beta: 0.5
+
+budget:
+  charge_controller_flops: true
+
+controller:
+  controller_type: rule_based
+  decision_frequency: 2
+  available_strategies:
+    - noop
+    - tta_tent
+    - ewc
+    - experience_replay
+    - der_pp
+    - buffer_realignment
+
+evaluation:
+  eval_every_n_steps: 2
+  recovery_tolerance: 0.05
+  output_dir: results
+  save_artifacts: false

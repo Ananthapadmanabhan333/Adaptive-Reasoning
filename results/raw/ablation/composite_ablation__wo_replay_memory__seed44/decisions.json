@@ -1,0 +1,402 @@
+[
+  {
+    "step": 0,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 0): initializing model representations via experience_replay."
+  },
+  {
+    "step": 1,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 2): initializing model representations via experience_replay."
+  },
+  {
+    "step": 3,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 4,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.46); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 5,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.027) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 7,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (0.982) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 9,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 11,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.840) and accuracy (0.984); deferring update to save compute."
+  },
+  {
+    "step": 13,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "ewc",
+    "justification": "Label shift detected with zero replay memory; selecting memory-free ewc."
+  },
+  {
+    "step": 15,
+    "strategy": "ewc",
+    "justification": "Label shift detected with zero replay memory; selecting memory-free ewc."
+  },
+  {
+    "step": 16,
+    "strategy": "ewc",
+    "justification": "Label shift detected with zero replay memory; selecting memory-free ewc."
+  },
+  {
+    "step": 17,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.422) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 19,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=0.79, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 20,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 21,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (0.973) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 23,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 25,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 27,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "ewc",
+    "justification": "Label shift detected with zero replay memory; selecting memory-free ewc."
+  },
+  {
+    "step": 29,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 30,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 31,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 32,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (0.947) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 33,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 35,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 37,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 39,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 41,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.813) and accuracy (0.898); deferring update to save compute."
+  },
+  {
+    "step": 43,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "experience_replay",
+    "justification": "Real concept drift detected without realignment arm; selecting high-plasticity experience_replay."
+  },
+  {
+    "step": 45,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 46,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.42); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 47,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 48,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 49,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 50,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (0.936) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 51,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 52,
+    "strategy": "experience_replay",
+    "justification": "Real concept drift detected without realignment arm; selecting high-plasticity experience_replay."
+  },
+  {
+    "step": 53,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=1.08, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 54,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 55,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=1.03, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 56,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=1.05, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 57,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=2 steps."
+  },
+  {
+    "step": 58,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.219) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 59,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 60,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.216) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 61,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 62,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.084) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 63,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 64,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.063) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 65,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 66,
+    "strategy": "experience_replay",
+    "justification": "Real concept drift detected without realignment arm; selecting high-plasticity experience_replay."
+  },
+  {
+    "step": 67,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 68,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.008) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 69,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 70,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 71,
+    "strategy": "experience_replay",
+    "justification": "Real concept drift detected without realignment arm; selecting high-plasticity experience_replay."
+  },
+  {
+    "step": 72,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 73,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 74,
+    "strategy": "ewc",
+    "justification": "Steady-state learning without replay memory; selecting ewc."
+  },
+  {
+    "step": 75,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 76,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.821) and accuracy (0.914); deferring update to save compute."
+  },
+  {
+    "step": 77,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 78,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.824) and accuracy (0.945); deferring update to save compute."
+  },
+  {
+    "step": 79,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "step": 0,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 1,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 3,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 4,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 5,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 6,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 7,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 8,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 9,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 11,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 13,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 15,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 16,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 17,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 19,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 21,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 23,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 25,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 27,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 29,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 31,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 32,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 33,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 34,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 35,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 36,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 37,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 38,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 39,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 41,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  },
+  {
+    "step": 43,
+    "strategy": "lwf",
+    "justification": "Reusing strategy 'lwf' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "lwf",
+    "justification": "Fixed baseline policy unconditionally selecting 'lwf'."
+  }
+]

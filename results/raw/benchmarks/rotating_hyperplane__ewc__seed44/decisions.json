@@ -1,0 +1,302 @@
+[
+  {
+    "step": 0,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 1,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 3,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 4,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 5,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 7,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 9,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 10,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 11,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 13,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 15,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 16,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 17,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 19,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 21,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 23,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 25,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 27,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 29,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 31,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 32,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 33,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 35,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 37,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 39,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 41,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 43,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 45,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 46,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 47,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 48,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 49,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 50,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 51,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 52,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 53,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 54,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 55,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 56,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 57,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 58,
+    "strategy": "ewc",
+    "justification": "Fixed baseline policy unconditionally selecting 'ewc'."
+  },
+  {
+    "step": 59,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  }
+]

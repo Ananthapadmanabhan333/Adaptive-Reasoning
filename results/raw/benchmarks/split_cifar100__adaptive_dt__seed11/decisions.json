@@ -1,0 +1,177 @@
+[
+  {
+    "step": 0,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 0): initializing model representations via experience_replay."
+  },
+  {
+    "step": 1,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 1): initializing model representations via experience_replay."
+  },
+  {
+    "step": 2,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 2): initializing model representations via experience_replay."
+  },
+  {
+    "step": 3,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=3.00); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 4,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=3.00); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 5,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=3.00); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 6,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=3.00); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 7,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39], severity=3.00); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 8,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[21], severity=3.00); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 9,
+    "strategy": "der_pp",
+    "justification": "Mixed distribution shift detected (severity=2.64); selecting balanced der_pp."
+  },
+  {
+    "step": 10,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=2.42); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 11,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=2.26); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 12,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.81); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 13,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.76); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 14,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[40, 41, 42, 43, 44, 45, 46, 47, 48, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59], severity=3.00); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 15,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[49], severity=2.28); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 16,
+    "strategy": "der_pp",
+    "justification": "Mixed distribution shift detected (severity=1.38); selecting balanced der_pp."
+  },
+  {
+    "step": 17,
+    "strategy": "der_pp",
+    "justification": "Mixed distribution shift detected (severity=1.07); selecting balanced der_pp."
+  },
+  {
+    "step": 18,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=0.78, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 19,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (3.500) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 21,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79], severity=3.00); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 22,
+    "strategy": "der_pp",
+    "justification": "Mixed distribution shift detected (severity=2.13); selecting balanced der_pp."
+  },
+  {
+    "step": 23,
+    "strategy": "der_pp",
+    "justification": "Mixed distribution shift detected (severity=1.06); selecting balanced der_pp."
+  },
+  {
+    "step": 24,
+    "strategy": "der_pp",
+    "justification": "Mixed distribution shift detected (severity=1.05); selecting balanced der_pp."
+  },
+  {
+    "step": 25,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (4.356) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 27,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[], severity=1.11); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 28,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99], severity=3.00); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 29,
+    "strategy": "der_pp",
+    "justification": "Mixed distribution shift detected (severity=2.09); selecting balanced der_pp."
+  },
+  {
+    "step": 30,
+    "strategy": "der_pp",
+    "justification": "Mixed distribution shift detected (severity=1.25); selecting balanced der_pp."
+  },
+  {
+    "step": 31,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=0.80, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 32,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.150; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 33,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=0.68, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 34,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (4.156) without clear shift alarm; applying cautious low-LR update via ewc."
+  }
+]

@@ -1,0 +1,109 @@
+name: benchmark_rotated_mnist__adaptive_bandit
+seed: 44
+deterministic: true
+device: auto
+stream:
+  dataset: rotated_mnist
+  scenario: domain_il
+  input_dim: 784
+  num_classes: 10
+  batch_size: 64
+  num_steps: 40
+  num_tasks: 4
+  shift_intensity: 1.0
+  shift_frequency: 20
+  gradual_window: 10
+  label_noise_rate: 0.0
+  input_noise_std: 0.0
+  expose_task_id: false
+  eval_samples_per_regime: 200
+  data_root: datasets
+  download: false
+  phases: []
+model:
+  architecture: mlp
+  input_dim: 784
+  input_channels: 1
+  image_size: 28
+  hidden_dims:
+  - 192
+  - 96
+  num_classes: 10
+  dropout: 0.1
+  norm_type: batch
+  ensemble_size: 1
+memory:
+  capacity: 400
+  max_bytes: null
+  selection_strategy: class_balanced
+  store_logits: true
+  probe_size: 40
+drift:
+  enable_feature_shift: true
+  enable_label_shift: true
+  enable_error_drift: true
+  enable_adwin: true
+  enable_confidence_shift: true
+  reference_window: 64
+  ks_alpha: 0.01
+  mmd_threshold: 0.15
+  js_label_threshold: 0.12
+  adwin_delta: 0.002
+  page_hinkley_delta: 0.005
+  page_hinkley_lambda: 0.25
+  confidence_z_threshold: 2.0
+uncertainty:
+  method: mc_dropout
+  mc_passes: 3
+  enable_temperature_scaling: true
+  ece_bins: 10
+  probe_every_n_steps: 4
+  mc_every_n_steps: 4
+continual_learning:
+  default_strategy: experience_replay
+  optimizer: adam
+  learning_rate: 0.0025
+  weight_decay: 0.0
+  epochs_per_batch: 2
+  replay_batch_size: 48
+  ewc_lambda: 25.0
+  ewc_online_gamma: 0.9
+  lwf_alpha: 1.0
+  lwf_temperature: 2.0
+  der_alpha: 0.5
+  der_beta: 0.5
+  tta_lr: 0.001
+  tta_entropy_margin: 1.5
+  realignment_purge_fraction: 0.35
+budget:
+  max_total_flops: null
+  max_memory_mb: null
+  charge_controller_flops: true
+controller:
+  controller_type: bandit
+  fixed_strategy: der_pp
+  periodic_interval: 5
+  decision_frequency: 2
+  disable_shift_detection: false
+  disable_uncertainty: false
+  disable_regularization: false
+  available_strategies:
+  - noop
+  - tta_tent
+  - ewc
+  - experience_replay
+  - der_pp
+  - buffer_realignment
+  stationary_skip_confidence: 0.8
+  stationary_accuracy_floor: 0.85
+  retention_drop_threshold: 0.08
+  uncertainty_high_threshold: 0.9
+  cooldown_steps: 2
+  bandit_gamma: 0.15
+  bandit_discount: 0.92
+  bandit_cost_weight: 0.05
+evaluation:
+  eval_every_n_steps: 4
+  recovery_tolerance: 0.05
+  output_dir: results
+  save_artifacts: false

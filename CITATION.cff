@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "ADAPTIVE-REASON: Continual Learning and Adaptive Intelligence Under Distribution Shift"
+message: "If you use this independent research framework or experimental artifacts, please cite it as below. Note: This is an independent MSc research portfolio artifact and is not peer-reviewed or published."
+type: software
+authors:
+  - name: "ADAPTIVE-REASON Independent Research Author"
+version: 0.2.0
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/Ananthapadmanabhan333/Adaptive-Reasoning"
+keywords:
+  - continual-learning
+  - distribution-shift
+  - concept-drift
+  - catastrophic-forgetting
+  - adaptive-strategy-selection
+  - budgeted-continual-learning
+  - uncertainty-estimation
+abstract: >-
+  ADAPTIVE-REASON is a reproducible continual learning research engine, multi-seed
+  experimental laboratory, and interactive inspection platform investigating Budgeted
+  Non-Stationary Continual Learning (B-NSCL) without oracle task boundaries.

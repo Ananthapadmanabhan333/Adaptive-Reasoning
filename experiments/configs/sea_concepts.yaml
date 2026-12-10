@@ -1,0 +1,66 @@
+name: benchmark_sea_concepts
+seed: 11
+deterministic: true
+device: auto
+
+stream:
+  dataset: sea
+  scenario: abrupt
+  input_dim: 3
+  num_classes: 2
+  batch_size: 48
+  num_steps: 60
+  shift_frequency: 15
+  label_noise_rate: 0.05
+  eval_samples_per_regime: 200
+  expose_task_id: false
+
+model:
+  architecture: mlp
+  input_dim: 3
+  hidden_dims: [64, 32]
+  num_classes: 2
+  dropout: 0.1
+  norm_type: batch
+
+memory:
+  capacity: 250
+  selection_strategy: reservoir
+  store_logits: true
+  probe_size: 32
+
+uncertainty:
+  method: mc_dropout
+  mc_passes: 3
+  mc_every_n_steps: 4
+  probe_every_n_steps: 4
+  enable_temperature_scaling: true
+
+continual_learning:
+  optimizer: adam
+  learning_rate: 0.005
+  epochs_per_batch: 2
+  replay_batch_size: 32
+  ewc_lambda: 20.0
+  der_alpha: 0.5
+  der_beta: 0.5
+
+budget:
+  charge_controller_flops: true
+
+controller:
+  controller_type: rule_based
+  decision_frequency: 2
+  available_strategies:
+    - noop
+    - tta_tent
+    - ewc
+    - experience_replay
+    - der_pp
+    - buffer_realignment
+
+evaluation:
+  eval_every_n_steps: 3
+  recovery_tolerance: 0.05
+  output_dir: results
+  save_artifacts: false

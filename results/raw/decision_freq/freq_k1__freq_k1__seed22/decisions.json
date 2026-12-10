@@ -1,0 +1,402 @@
+[
+  {
+    "step": 0,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 0): initializing model representations via experience_replay."
+  },
+  {
+    "step": 1,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 1): initializing model representations via experience_replay."
+  },
+  {
+    "step": 2,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 2): initializing model representations via experience_replay."
+  },
+  {
+    "step": 3,
+    "strategy": "der_pp",
+    "justification": "Mixed distribution shift detected (severity=1.38); selecting balanced der_pp."
+  },
+  {
+    "step": 4,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.603) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 5,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.491) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 6,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.371) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 7,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.375) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 8,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.226) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 9,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.207) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 10,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.080) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 11,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.973) and accuracy (0.969); deferring update to save compute."
+  },
+  {
+    "step": 12,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.997) and accuracy (0.969); deferring update to save compute."
+  },
+  {
+    "step": 13,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.986) and accuracy (0.969); deferring update to save compute."
+  },
+  {
+    "step": 14,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[3, 4, 5], severity=3.00); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 15,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[], severity=2.20); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 16,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[], severity=1.05); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 17,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.250; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 18,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 19,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=0.60, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 20,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 21,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 22,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 23,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.083; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 24,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.963) and accuracy (0.883); deferring update to save compute."
+  },
+  {
+    "step": 25,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.954) and accuracy (0.934); deferring update to save compute."
+  },
+  {
+    "step": 26,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.928) and accuracy (0.938); deferring update to save compute."
+  },
+  {
+    "step": 27,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.083; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 28,
+    "strategy": "der_pp",
+    "justification": "Mixed distribution shift detected (severity=1.65); selecting balanced der_pp."
+  },
+  {
+    "step": 29,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.891) and accuracy (0.949); deferring update to save compute."
+  },
+  {
+    "step": 30,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.947) and accuracy (0.934); deferring update to save compute."
+  },
+  {
+    "step": 31,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.930) and accuracy (0.922); deferring update to save compute."
+  },
+  {
+    "step": 32,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.111; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 33,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.964) and accuracy (0.918); deferring update to save compute."
+  },
+  {
+    "step": 34,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.971) and accuracy (0.922); deferring update to save compute."
+  },
+  {
+    "step": 35,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.970) and accuracy (0.914); deferring update to save compute."
+  },
+  {
+    "step": 36,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.083; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 37,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.955) and accuracy (0.918); deferring update to save compute."
+  },
+  {
+    "step": 38,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.968) and accuracy (0.926); deferring update to save compute."
+  },
+  {
+    "step": 39,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.992) and accuracy (0.934); deferring update to save compute."
+  },
+  {
+    "step": 40,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.997) and accuracy (0.934); deferring update to save compute."
+  },
+  {
+    "step": 41,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.914) and accuracy (0.926); deferring update to save compute."
+  },
+  {
+    "step": 42,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.111; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 43,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.21, acc=0.59375); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 44,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.30); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 45,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 46,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.111; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 47,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.139; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 48,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.139; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 49,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 50,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.139; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 51,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=2.73); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 52,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 53,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 54,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.48); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 55,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=1.14, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 56,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.472; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 57,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.472; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 58,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.472; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 59,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.417; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 60,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.472; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 61,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.20, acc=0.6875); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 62,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.111; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 63,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.222; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 64,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.167; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 65,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.167; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 66,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.52, acc=0.0625); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 67,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.278; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 68,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.361; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 69,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 70,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.556; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 71,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.361; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 72,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.167; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 73,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.417; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 74,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.444; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 75,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.333; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 76,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.167; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 77,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.278; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 78,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.361; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 79,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.167; prioritizing consolidation via der_pp."
+  }
+]

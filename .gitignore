@@ -1,0 +1,33 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Datasets & large artifacts
+datasets/raw/
+datasets/cache/
+datasets/MNIST/
+datasets/cifar-100-python/
+datasets/*.tar.gz
+datasets/*.gz
+datasets/*.zip
+results/runs/
+*.pt
+*.pth
+*.ckpt
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,302 @@
+[
+  {
+    "step": 0,
+    "strategy": "der_pp",
+    "justification": "Discounted EXP3 sampled 'der_pp' (p=0.200; shift=none, recent_acc=0.458)."
+  },
+  {
+    "step": 1,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "buffer_realignment",
+    "justification": "Discounted EXP3 sampled 'buffer_realignment' (p=0.162; shift=covariate, recent_acc=0.632)."
+  },
+  {
+    "step": 3,
+    "strategy": "tta_tent",
+    "justification": "Discounted EXP3 sampled 'tta_tent' (p=0.160; shift=covariate, recent_acc=0.698)."
+  },
+  {
+    "step": 4,
+    "strategy": "tta_tent",
+    "justification": "Discounted EXP3 sampled 'tta_tent' (p=0.178; shift=none, recent_acc=0.733)."
+  },
+  {
+    "step": 5,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=2 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "ewc",
+    "justification": "Discounted EXP3 sampled 'ewc' (p=0.152; shift=none, recent_acc=0.780)."
+  },
+  {
+    "step": 7,
+    "strategy": "der_pp",
+    "justification": "Discounted EXP3 sampled 'der_pp' (p=0.165; shift=concept, recent_acc=0.799)."
+  },
+  {
+    "step": 8,
+    "strategy": "der_pp",
+    "justification": "Discounted EXP3 sampled 'der_pp' (p=0.182; shift=none, recent_acc=0.862)."
+  },
+  {
+    "step": 9,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "buffer_realignment",
+    "justification": "Discounted EXP3 sampled 'buffer_realignment' (p=0.155; shift=none, recent_acc=0.909)."
+  },
+  {
+    "step": 11,
+    "strategy": "noop",
+    "justification": "Discounted EXP3 sampled 'noop' (p=0.145; shift=covariate, recent_acc=0.909)."
+  },
+  {
+    "step": 12,
+    "strategy": "ewc",
+    "justification": "Discounted EXP3 sampled 'ewc' (p=0.155; shift=none, recent_acc=0.901)."
+  },
+  {
+    "step": 13,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "ewc",
+    "justification": "Discounted EXP3 sampled 'ewc' (p=0.189; shift=none, recent_acc=0.893)."
+  },
+  {
+    "step": 15,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 16,
+    "strategy": "experience_replay",
+    "justification": "Discounted EXP3 sampled 'experience_replay' (p=0.140; shift=none, recent_acc=0.878)."
+  },
+  {
+    "step": 17,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "noop",
+    "justification": "Discounted EXP3 sampled 'noop' (p=0.150; shift=none, recent_acc=0.862)."
+  },
+  {
+    "step": 19,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "ewc",
+    "justification": "Discounted EXP3 sampled 'ewc' (p=0.186; shift=none, recent_acc=0.885)."
+  },
+  {
+    "step": 21,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "noop",
+    "justification": "Discounted EXP3 sampled 'noop' (p=0.178; shift=none, recent_acc=0.901)."
+  },
+  {
+    "step": 23,
+    "strategy": "buffer_realignment",
+    "justification": "Discounted EXP3 sampled 'buffer_realignment' (p=0.144; shift=covariate, recent_acc=0.901)."
+  },
+  {
+    "step": 24,
+    "strategy": "experience_replay",
+    "justification": "Discounted EXP3 sampled 'experience_replay' (p=0.156; shift=none, recent_acc=0.909)."
+  },
+  {
+    "step": 25,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "experience_replay",
+    "justification": "Discounted EXP3 sampled 'experience_replay' (p=0.191; shift=none, recent_acc=0.930)."
+  },
+  {
+    "step": 27,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "buffer_realignment",
+    "justification": "Discounted EXP3 sampled 'buffer_realignment' (p=0.151; shift=none, recent_acc=0.924)."
+  },
+  {
+    "step": 29,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "ewc",
+    "justification": "Discounted EXP3 sampled 'ewc' (p=0.168; shift=none, recent_acc=0.914)."
+  },
+  {
+    "step": 31,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 32,
+    "strategy": "ewc",
+    "justification": "Discounted EXP3 sampled 'ewc' (p=0.198; shift=none, recent_acc=0.888)."
+  },
+  {
+    "step": 33,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "experience_replay",
+    "justification": "Discounted EXP3 sampled 'experience_replay' (p=0.179; shift=none, recent_acc=0.870)."
+  },
+  {
+    "step": 35,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "noop",
+    "justification": "Discounted EXP3 sampled 'noop' (p=0.150; shift=concept, recent_acc=0.844)."
+  },
+  {
+    "step": 37,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "noop",
+    "justification": "Discounted EXP3 sampled 'noop' (p=0.188; shift=none, recent_acc=0.833)."
+  },
+  {
+    "step": 39,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "tta_tent",
+    "justification": "Discounted EXP3 sampled 'tta_tent' (p=0.134; shift=none, recent_acc=0.857)."
+  },
+  {
+    "step": 41,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "experience_replay",
+    "justification": "Discounted EXP3 sampled 'experience_replay' (p=0.171; shift=none, recent_acc=0.862)."
+  },
+  {
+    "step": 43,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "experience_replay",
+    "justification": "Discounted EXP3 sampled 'experience_replay' (p=0.202; shift=none, recent_acc=0.878)."
+  },
+  {
+    "step": 45,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 46,
+    "strategy": "noop",
+    "justification": "Discounted EXP3 sampled 'noop' (p=0.178; shift=none, recent_acc=0.867)."
+  },
+  {
+    "step": 47,
+    "strategy": "tta_tent",
+    "justification": "Discounted EXP3 sampled 'tta_tent' (p=0.160; shift=concept, recent_acc=0.846)."
+  },
+  {
+    "step": 48,
+    "strategy": "der_pp",
+    "justification": "Discounted EXP3 sampled 'der_pp' (p=0.134; shift=none, recent_acc=0.823)."
+  },
+  {
+    "step": 49,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 50,
+    "strategy": "tta_tent",
+    "justification": "Discounted EXP3 sampled 'tta_tent' (p=0.169; shift=none, recent_acc=0.828)."
+  },
+  {
+    "step": 51,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=2 steps."
+  },
+  {
+    "step": 52,
+    "strategy": "ewc",
+    "justification": "Discounted EXP3 sampled 'ewc' (p=0.146; shift=none, recent_acc=0.839)."
+  },
+  {
+    "step": 53,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 54,
+    "strategy": "tta_tent",
+    "justification": "Discounted EXP3 sampled 'tta_tent' (p=0.189; shift=none, recent_acc=0.865)."
+  },
+  {
+    "step": 55,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=2 steps."
+  },
+  {
+    "step": 56,
+    "strategy": "der_pp",
+    "justification": "Discounted EXP3 sampled 'der_pp' (p=0.152; shift=none, recent_acc=0.914)."
+  },
+  {
+    "step": 57,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 58,
+    "strategy": "tta_tent",
+    "justification": "Discounted EXP3 sampled 'tta_tent' (p=0.202; shift=none, recent_acc=0.917)."
+  },
+  {
+    "step": 59,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=2 steps."
+  }
+]

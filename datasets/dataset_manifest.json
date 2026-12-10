@@ -1,0 +1,19 @@
+{
+  "mnist": {
+    "train_samples": 60000,
+    "test_samples": 10000,
+    "staged_utc": "2026-12-09T21:37:14.223380+00:00",
+    "license": "CC BY-SA 3.0 (LeCun, Cortes, Burges)"
+  },
+  "cifar100": {
+    "train_samples": 50000,
+    "test_samples": 10000,
+    "staged_utc": "2026-12-09T21:39:45.981668+00:00",
+    "license": "Academic research terms / CC BY 4.0 mirrors (Krizhevsky, 2009)"
+  },
+  "domainnet_mini": {
+    "status": "not_downloaded_by_default",
+    "reason": "Full DomainNet archives exceed 18 GB; omitted from automated CPU staging. Stage manually from http://ai.bu.edu/M3SDA/ under datasets/domainnet/ for GPU runs.",
+    "license": "Non-profit academic research and educational use only (Peng et al., ICCV 2019)."
+  }
+}

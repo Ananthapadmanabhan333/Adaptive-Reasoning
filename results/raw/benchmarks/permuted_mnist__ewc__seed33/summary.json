@@ -1,0 +1,48 @@
+{
+  "suite": "benchmarks",
+  "benchmark": "permuted_mnist",
+  "method": "ewc",
+  "seed": 33,
+  "controller_type": "fixed",
+  "memory_capacity": 400,
+  "max_total_flops": null,
+  "decision_frequency": 2,
+  "final_prequential_accuracy": 0.75,
+  "anytime_average_accuracy": 0.653515625,
+  "final_average_retention_accuracy": 0.7612500041723251,
+  "previous_task_retention": 0.721666673819224,
+  "obsolete_concept_accuracy": null,
+  "forgetting_measure": 0.12000000476837158,
+  "backward_transfer": -0.0933333436648051,
+  "forward_transfer": 0.036666665226221085,
+  "worst_regime_accuracy": 0.6109375,
+  "mean_detection_delay": 0.0,
+  "mean_adaptation_delay": 0.0,
+  "mean_recovery_time": 3.3333333333333335,
+  "mean_pre_shift_accuracy": 0.7829861111111112,
+  "mean_post_shift_accuracy": 0.43923611111111116,
+  "false_alarm_rate": 0.21428571428571427,
+  "mean_ece": 0.23514556980517226,
+  "mean_brier_score": 0.5561425985253844,
+  "total_train_time_s": 0.3779802980422974,
+  "mean_inference_latency_ms": 1.4746825456619264,
+  "total_flops": 8108582400.0,
+  "controller_overhead_ratio": 0.08801341156747695,
+  "peak_memory_mb": 3.1722335815429688,
+  "number_of_model_updates": 40,
+  "strategy_counts": {
+    "ewc": 40
+  },
+  "per_regime_accuracy": {
+    "domain_0": 0.6109375,
+    "domain_1": 0.6953125,
+    "domain_2": 0.64375,
+    "domain_3": 0.6640625
+  },
+  "final_probe_accuracies": {
+    "probe_t0_d0_c0": 0.6600000262260437,
+    "probe_t1_d1_c0": 0.7250000238418579,
+    "probe_t2_d2_c0": 0.7799999713897705,
+    "probe_t3_d3_c0": 0.8799999952316284
+  }
+}

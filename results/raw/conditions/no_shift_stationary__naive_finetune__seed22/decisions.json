@@ -1,0 +1,227 @@
+[
+  {
+    "step": 0,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 1,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 3,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 4,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 5,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 6,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 7,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 9,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 11,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 13,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 15,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 16,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 17,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 19,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 21,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 23,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 25,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 27,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 29,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 31,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 32,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 33,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 35,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 37,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 39,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 41,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 43,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  }
+]

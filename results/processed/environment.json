@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-12-09T21:40:10.036616+00:00",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "cpu_count": 16,
+  "torch_num_threads": 8,
+  "cuda_available": false,
+  "cuda_device_name": null,
+  "packages": {
+    "torch": "2.12.1",
+    "torchvision": "0.27.1",
+    "numpy": "1.26.4",
+    "pandas": "2.1.1",
+    "scikit-learn": "1.3.0",
+    "scipy": "1.11.3",
+    "river": "0.21.2",
+    "pydantic": "2.13.4",
+    "PyYAML": "6.0.3",
+    "matplotlib": "3.7.3",
+    "pytest": "7.4.2"
+  }
+}

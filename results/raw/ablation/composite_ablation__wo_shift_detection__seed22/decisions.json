@@ -1,0 +1,402 @@
+[
+  {
+    "step": 0,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 0): initializing model representations via experience_replay."
+  },
+  {
+    "step": 1,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 2): initializing model representations via experience_replay."
+  },
+  {
+    "step": 3,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 4,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.597) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 5,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.402) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 7,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.258) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 9,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.132) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 11,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.988) and accuracy (0.957); deferring update to save compute."
+  },
+  {
+    "step": 13,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 15,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 16,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.528; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 17,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 19,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 21,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 23,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 25,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.979) and accuracy (0.906); deferring update to save compute."
+  },
+  {
+    "step": 27,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.111; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 29,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.959) and accuracy (0.918); deferring update to save compute."
+  },
+  {
+    "step": 31,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 32,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.906) and accuracy (0.902); deferring update to save compute."
+  },
+  {
+    "step": 33,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.947) and accuracy (0.895); deferring update to save compute."
+  },
+  {
+    "step": 35,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.083; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 37,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.921) and accuracy (0.891); deferring update to save compute."
+  },
+  {
+    "step": 39,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.083; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 41,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.957) and accuracy (0.887); deferring update to save compute."
+  },
+  {
+    "step": 43,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.111; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 45,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 46,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 47,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 48,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.139; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 49,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 50,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 51,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 52,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.083; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 53,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 54,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.115) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 55,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 56,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.556; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 57,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 58,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.290) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 59,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 60,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.417; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 61,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 62,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.112) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 63,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 64,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.389; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 65,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 66,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.229) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 67,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 68,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.306; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 69,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 70,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.164) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 71,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 72,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.444; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 73,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 74,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 75,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 76,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.278; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 77,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 78,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 79,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  }
+]

@@ -1,0 +1,68 @@
+name: benchmark_permuted_mnist
+seed: 11
+deterministic: true
+device: auto
+
+stream:
+  dataset: permuted_mnist
+  scenario: domain_il
+  input_dim: 784
+  num_classes: 10
+  num_tasks: 4
+  batch_size: 64
+  num_steps: 40
+  shift_intensity: 1.0
+  eval_samples_per_regime: 200
+  data_root: datasets
+  download: false
+  expose_task_id: false
+
+model:
+  architecture: mlp
+  input_dim: 784
+  hidden_dims: [192, 96]
+  num_classes: 10
+  dropout: 0.1
+  norm_type: batch
+
+memory:
+  capacity: 400
+  selection_strategy: class_balanced
+  store_logits: true
+  probe_size: 40
+
+uncertainty:
+  method: mc_dropout
+  mc_passes: 3
+  mc_every_n_steps: 4
+  probe_every_n_steps: 4
+  enable_temperature_scaling: true
+
+continual_learning:
+  optimizer: adam
+  learning_rate: 0.0025
+  epochs_per_batch: 2
+  replay_batch_size: 48
+  ewc_lambda: 25.0
+  der_alpha: 0.5
+  der_beta: 0.5
+
+budget:
+  charge_controller_flops: true
+
+controller:
+  controller_type: rule_based
+  decision_frequency: 2
+  available_strategies:
+    - noop
+    - tta_tent
+    - ewc
+    - experience_replay
+    - der_pp
+    - buffer_realignment
+
+evaluation:
+  eval_every_n_steps: 4
+  recovery_tolerance: 0.05
+  output_dir: results
+  save_artifacts: false

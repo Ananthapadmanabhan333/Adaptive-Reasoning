@@ -1,0 +1,242 @@
+[
+  {
+    "step": 0,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 1,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 3,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 4,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 5,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 7,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 9,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 11,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 13,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 15,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 16,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 17,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 18,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 19,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 21,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 22,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 23,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 25,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 27,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 29,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 31,
+    "strategy": "naive_finetune",
+    "justification": "Reusing strategy 'naive_finetune' between decision_frequency=2 steps."
+  },
+  {
+    "step": 32,
+    "strategy": "naive_finetune",
+    "justification": "Fixed baseline policy unconditionally selecting 'naive_finetune'."
+  },
+  {
+    "step": 33,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 34,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 35,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 36,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 37,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 38,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 39,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 40,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 41,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 42,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 43,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 44,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 45,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 46,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 47,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  }
+]

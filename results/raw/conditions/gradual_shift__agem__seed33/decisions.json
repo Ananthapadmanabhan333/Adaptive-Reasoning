@@ -1,0 +1,242 @@
+[
+  {
+    "step": 0,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 1,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 3,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 4,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 5,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 7,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 9,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 11,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 13,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 15,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 16,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 17,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 19,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 21,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 23,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 25,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 27,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 29,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 31,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 32,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 33,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 35,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 37,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 39,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 41,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 43,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 45,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  },
+  {
+    "step": 46,
+    "strategy": "agem",
+    "justification": "Fixed baseline policy unconditionally selecting 'agem'."
+  },
+  {
+    "step": 47,
+    "strategy": "agem",
+    "justification": "Reusing strategy 'agem' between decision_frequency=2 steps."
+  }
+]

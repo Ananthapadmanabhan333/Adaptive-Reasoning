@@ -1,0 +1,67 @@
+name: benchmark_split_cifar100
+seed: 11
+deterministic: true
+device: auto
+
+stream:
+  dataset: split_cifar100
+  scenario: class_il
+  input_dim: 3072
+  num_classes: 100
+  num_tasks: 5
+  batch_size: 64
+  num_steps: 35
+  eval_samples_per_regime: 120
+  data_root: datasets
+  download: false
+  expose_task_id: false
+
+model:
+  architecture: cnn
+  input_channels: 3
+  image_size: 32
+  num_classes: 100
+  dropout: 0.1
+  norm_type: batch
+
+memory:
+  capacity: 500
+  selection_strategy: class_balanced
+  store_logits: true
+  probe_size: 40
+
+uncertainty:
+  method: mc_dropout
+  mc_passes: 3
+  mc_every_n_steps: 4
+  probe_every_n_steps: 4
+  enable_temperature_scaling: true
+
+continual_learning:
+  optimizer: adam
+  learning_rate: 0.002
+  epochs_per_batch: 2
+  replay_batch_size: 48
+  ewc_lambda: 25.0
+  der_alpha: 0.5
+  der_beta: 0.5
+
+budget:
+  charge_controller_flops: true
+
+controller:
+  controller_type: rule_based
+  decision_frequency: 2
+  available_strategies:
+    - noop
+    - tta_tent
+    - ewc
+    - experience_replay
+    - der_pp
+    - buffer_realignment
+
+evaluation:
+  eval_every_n_steps: 5
+  recovery_tolerance: 0.05
+  output_dir: results
+  save_artifacts: false

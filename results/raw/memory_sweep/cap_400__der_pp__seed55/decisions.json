@@ -1,0 +1,402 @@
+[
+  {
+    "step": 0,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 1,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 3,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 4,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 5,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 7,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 9,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 11,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 13,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 15,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 16,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 17,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 19,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 21,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 22,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 23,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 25,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 27,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 29,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 31,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 32,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 33,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 35,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 37,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 39,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 41,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 43,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 45,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 46,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 47,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 48,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 49,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 50,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 51,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 52,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 53,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 54,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 55,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 56,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 57,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 58,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 59,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 60,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 61,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 62,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 63,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 64,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 65,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 66,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 67,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 68,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 69,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 70,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 71,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 72,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 73,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 74,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 75,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 76,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 77,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 78,
+    "strategy": "der_pp",
+    "justification": "Fixed baseline policy unconditionally selecting 'der_pp'."
+  },
+  {
+    "step": 79,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  }
+]

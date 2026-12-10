@@ -1,0 +1,402 @@
+[
+  {
+    "step": 0,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 0): initializing model representations via experience_replay."
+  },
+  {
+    "step": 1,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 2): initializing model representations via experience_replay."
+  },
+  {
+    "step": 3,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 4,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.44); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 5,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 7,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 9,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 11,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 13,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[3, 4, 5], severity=3.00); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 15,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[], severity=2.06); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 16,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.472; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 17,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 19,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=0.93, acc=1.0); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 20,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=0.96, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 21,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=2 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 23,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.167; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 25,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 27,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[], severity=1.25); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 29,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 31,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 32,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.083; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 33,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 35,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 37,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 39,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 41,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 43,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.06, acc=0.6875); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 45,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=2 steps."
+  },
+  {
+    "step": 46,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 47,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=0.91, acc=0.625); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 48,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.111; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 49,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 50,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 51,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 52,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=2.42, acc=0.0); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 53,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=2 steps."
+  },
+  {
+    "step": 54,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 55,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 56,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.389; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 57,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 58,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 59,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 60,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.306; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 61,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 62,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 63,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 64,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.250; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 65,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 66,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.73, acc=0.1875); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 67,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=2 steps."
+  },
+  {
+    "step": 68,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.556; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 69,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 70,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 71,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 72,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.333; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 73,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 74,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 75,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 76,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.250; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 77,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 78,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 79,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  }
+]

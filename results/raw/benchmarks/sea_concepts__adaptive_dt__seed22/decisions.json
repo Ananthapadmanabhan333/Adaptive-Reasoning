@@ -1,0 +1,302 @@
+[
+  {
+    "step": 0,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 0): initializing model representations via experience_replay."
+  },
+  {
+    "step": 1,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 2): initializing model representations via experience_replay."
+  },
+  {
+    "step": 3,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=0.78, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 4,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 5,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 7,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 9,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 11,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.930) and accuracy (0.870); deferring update to save compute."
+  },
+  {
+    "step": 13,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.897) and accuracy (0.854); deferring update to save compute."
+  },
+  {
+    "step": 15,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 16,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 17,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 19,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.16, acc=0.75); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 21,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=2 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 23,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 25,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.943) and accuracy (0.878); deferring update to save compute."
+  },
+  {
+    "step": 27,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.927) and accuracy (0.896); deferring update to save compute."
+  },
+  {
+    "step": 29,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.934) and accuracy (0.885); deferring update to save compute."
+  },
+  {
+    "step": 31,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.30, acc=0.7291666666666667); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 32,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.920) and accuracy (0.862); deferring update to save compute."
+  },
+  {
+    "step": 33,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 35,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.094; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 37,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 39,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 41,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.898) and accuracy (0.859); deferring update to save compute."
+  },
+  {
+    "step": 43,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.884) and accuracy (0.854); deferring update to save compute."
+  },
+  {
+    "step": 45,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 46,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.910) and accuracy (0.862); deferring update to save compute."
+  },
+  {
+    "step": 47,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 48,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.904) and accuracy (0.854); deferring update to save compute."
+  },
+  {
+    "step": 49,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 50,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 51,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.50, acc=0.6875); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 52,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=2.48); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 53,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 54,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 55,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 56,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 57,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 58,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.837) and accuracy (0.867); deferring update to save compute."
+  },
+  {
+    "step": 59,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  }
+]

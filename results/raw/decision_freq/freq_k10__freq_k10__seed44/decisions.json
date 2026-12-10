@@ -1,0 +1,402 @@
+[
+  {
+    "step": 0,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 0): initializing model representations via experience_replay."
+  },
+  {
+    "step": 1,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=10 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 2): initializing model representations via experience_replay."
+  },
+  {
+    "step": 3,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 4,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.77); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 5,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 7,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 9,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (0.905) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 11,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=10 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=10 steps."
+  },
+  {
+    "step": 13,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=10 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[3, 4, 5], severity=3.00); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 15,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[], severity=2.00); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 16,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[], severity=1.09); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 17,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 19,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.25, acc=0.9375); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 21,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 23,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 25,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 27,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[], severity=1.73); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 29,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 30,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.500; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 31,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=3.00); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 32,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.68); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 33,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.22); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 34,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 35,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 37,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 39,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.139; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 41,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 43,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 44,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 45,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 46,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 47,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 48,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 49,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 50,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.083; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 51,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 52,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=2.74, acc=0.0); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 53,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.76); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 54,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 55,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=1.14, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 56,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=10 steps."
+  },
+  {
+    "step": 57,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=10 steps."
+  },
+  {
+    "step": 58,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=10 steps."
+  },
+  {
+    "step": 59,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=10 steps."
+  },
+  {
+    "step": 60,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.500; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 61,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 62,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 63,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 64,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 65,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=10 steps."
+  },
+  {
+    "step": 66,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.17, acc=0.1875); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 67,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 68,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 69,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 70,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 71,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.17, acc=0.9375); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 72,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 73,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 74,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 75,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 76,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 77,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 78,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  },
+  {
+    "step": 79,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=10 steps."
+  }
+]

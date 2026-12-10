@@ -1,0 +1,402 @@
+[
+  {
+    "step": 0,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 0): initializing model representations via experience_replay."
+  },
+  {
+    "step": 1,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "experience_replay",
+    "justification": "Warm-up phase (step 2): initializing model representations via experience_replay."
+  },
+  {
+    "step": 3,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 4,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=0.97, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 5,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=2 steps."
+  },
+  {
+    "step": 6,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.467) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 7,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.339) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 9,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.112) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 11,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.972) and accuracy (0.957); deferring update to save compute."
+  },
+  {
+    "step": 13,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[3, 4, 5], severity=3.00); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 15,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[], severity=1.90); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 16,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.444; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 17,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=0.72, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 18,
+    "strategy": "tta_tent",
+    "justification": "Covariate shift detected (severity=0.54, budget_tight=False); selecting low-FLOP normalization adaptation (tta_tent)."
+  },
+  {
+    "step": 19,
+    "strategy": "tta_tent",
+    "justification": "Reusing strategy 'tta_tent' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.222; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 21,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 22,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 23,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.083; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 25,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.946) and accuracy (0.867); deferring update to save compute."
+  },
+  {
+    "step": 27,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "der_pp",
+    "justification": "Label/class-incremental shift detected (novel=[], severity=1.39); selecting der_pp to expand boundaries while retaining prior classes."
+  },
+  {
+    "step": 29,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.923) and accuracy (0.910); deferring update to save compute."
+  },
+  {
+    "step": 31,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 32,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.167; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 33,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.928) and accuracy (0.871); deferring update to save compute."
+  },
+  {
+    "step": 35,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.083; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 37,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.915) and accuracy (0.891); deferring update to save compute."
+  },
+  {
+    "step": 39,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.931) and accuracy (0.914); deferring update to save compute."
+  },
+  {
+    "step": 41,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.908) and accuracy (0.879); deferring update to save compute."
+  },
+  {
+    "step": 43,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.950) and accuracy (0.855); deferring update to save compute."
+  },
+  {
+    "step": 45,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.18, acc=0.6875); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 46,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 47,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 48,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.139; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 49,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 50,
+    "strategy": "der_pp",
+    "justification": "Steady-state learning with replay memory available; selecting lightweight der_pp."
+  },
+  {
+    "step": 51,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=3.00); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 52,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 53,
+    "strategy": "der_pp",
+    "justification": "Strong covariate shift (severity=1.47); selecting der_pp for full representation adaptation with retention."
+  },
+  {
+    "step": 54,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 55,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 56,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.417; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 57,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 58,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.034) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 59,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 60,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.611; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 61,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 62,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (1.143) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 63,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 64,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.250; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 65,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 66,
+    "strategy": "buffer_realignment",
+    "justification": "Real concept drift detected (severity=1.64, acc=0.0625); purging stale exemplars and increasing plasticity."
+  },
+  {
+    "step": 67,
+    "strategy": "buffer_realignment",
+    "justification": "Reusing strategy 'buffer_realignment' between decision_frequency=2 steps."
+  },
+  {
+    "step": 68,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.306; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 69,
+    "strategy": "der_pp",
+    "justification": "Moderate error-rate drift (possible label noise or cooldown active); applying damped-regularization der_pp to prevent destructive reset."
+  },
+  {
+    "step": 70,
+    "strategy": "ewc",
+    "justification": "Elevated predictive entropy (0.901) without clear shift alarm; applying cautious low-LR update via ewc."
+  },
+  {
+    "step": 71,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 72,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.472; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 73,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 74,
+    "strategy": "ewc",
+    "justification": "Steady-state under tight compute budget; selecting single-epoch EWC."
+  },
+  {
+    "step": 75,
+    "strategy": "ewc",
+    "justification": "Reusing strategy 'ewc' between decision_frequency=2 steps."
+  },
+  {
+    "step": 76,
+    "strategy": "der_pp",
+    "justification": "Retention probe dropped by 0.444; prioritizing consolidation via der_pp."
+  },
+  {
+    "step": 77,
+    "strategy": "der_pp",
+    "justification": "Reusing strategy 'der_pp' between decision_frequency=2 steps."
+  },
+  {
+    "step": 78,
+    "strategy": "noop",
+    "justification": "Stationary regime with high calibrated confidence (0.852) and accuracy (0.914); deferring update to save compute."
+  },
+  {
+    "step": 79,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  }
+]

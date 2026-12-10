@@ -1,0 +1,242 @@
+[
+  {
+    "step": 0,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 1,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 3,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 4,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 5,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 6,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 7,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 8,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 9,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 11,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 13,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 15,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 16,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 17,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 18,
+    "strategy": "experience_replay",
+    "justification": "Fixed baseline policy unconditionally selecting 'experience_replay'."
+  },
+  {
+    "step": 19,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 20,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 21,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 22,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 23,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 24,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 25,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 26,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 27,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 28,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 29,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 30,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 31,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 32,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 33,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 34,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 35,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 36,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 37,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 38,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 39,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 40,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 41,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 42,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 43,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 44,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 45,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 46,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  },
+  {
+    "step": 47,
+    "strategy": "noop",
+    "justification": "Fixed controller halted update due to exhausted FLOP budget."
+  }
+]

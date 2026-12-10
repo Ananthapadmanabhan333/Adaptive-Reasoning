@@ -1,0 +1,242 @@
+[
+  {
+    "step": 0,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 0 (period=4)."
+  },
+  {
+    "step": 1,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 2,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 3,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 4,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 4 (period=4)."
+  },
+  {
+    "step": 5,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 6,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 7,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 8,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 8 (period=4)."
+  },
+  {
+    "step": 9,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 10,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 11,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 12,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 12 (period=4)."
+  },
+  {
+    "step": 13,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 14,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 15,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 16,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 16 (period=4)."
+  },
+  {
+    "step": 17,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 18,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 19,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 20,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 20 (period=4)."
+  },
+  {
+    "step": 21,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 22,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 23,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 24,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 24 (period=4)."
+  },
+  {
+    "step": 25,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 26,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 27,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 28,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 28 (period=4)."
+  },
+  {
+    "step": 29,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 30,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 31,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 32,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 32 (period=4)."
+  },
+  {
+    "step": 33,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 34,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 35,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 36,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 36 (period=4)."
+  },
+  {
+    "step": 37,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 38,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 39,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 40,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 40 (period=4)."
+  },
+  {
+    "step": 41,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 42,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 43,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  },
+  {
+    "step": 44,
+    "strategy": "experience_replay",
+    "justification": "Periodic retraining triggered at step 44 (period=4)."
+  },
+  {
+    "step": 45,
+    "strategy": "experience_replay",
+    "justification": "Reusing strategy 'experience_replay' between decision_frequency=2 steps."
+  },
+  {
+    "step": 46,
+    "strategy": "noop",
+    "justification": "Between periodic retraining intervals (period=4); skipping update."
+  },
+  {
+    "step": 47,
+    "strategy": "noop",
+    "justification": "Reusing strategy 'noop' between decision_frequency=2 steps."
+  }
+]
